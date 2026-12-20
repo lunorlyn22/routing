@@ -1,5 +1,5 @@
 {
-  "name": "RU & LAN Direct + Block Ads",
+  "name": "RU & Напрямую + Блокировка рекламы",
   "blockip": [],
   "blocksites": [
     "geosite:category-ads-all"
